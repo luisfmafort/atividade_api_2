@@ -1,0 +1,112 @@
+{
+  "info": {
+    "_postman_id": "aff074ba-edc1-4000-8e1b-997e34278952",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53436303",
+    "_collection_link": "https://go.postman.co/collection/53436303-aff074ba-edc1-4000-8e1b-997e34278952?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get data",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Post data",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "disabled": false
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"message\":\"hello\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://postman-echo.com/post",
+          "protocol": "https",
+          "host": [
+            "postman-echo",
+            "com"
+          ],
+          "path": [
+            "post"
+          ]
+        },
+        "description": "Generated from cURL: curl --location 'https://postman-echo.com/post' --header 'Content-Type: application/json' --data '{\"message\":\"hello\"}'"
+      },
+      "response": []
+    },
+    {
+      "name": "Put data",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n        \"title\": \"Your Turn to Die\",\r\n        \"platform\": \"PC\",\r\n        \"genre\": \"Visual Novel\",\r\n        \"hours_played\": 299\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/jogos/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "jogos",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete data",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/jogos/11",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "jogos",
+            "11"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
