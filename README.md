@@ -12,4 +12,4 @@ Esta é uma API REST completa desenvolvida para a disciplina de [Nome da Matéri
 
 1. **Clone o repositório:**
    ```bash
-   git clone (https://github.com/luisfmafort/atividade_api_2.git)
+   git clone https://github.com/luisfmafort/atividade_api_2.git
